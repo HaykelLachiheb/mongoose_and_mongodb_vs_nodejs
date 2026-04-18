@@ -1,9 +1,10 @@
-// Example: SQL to NoSQL Migration using DLoader (conceptual)
+# SQL to NoSQL Migration Example using DLoader (Conceptual)
 
-// Hypothetical DLoader import (replace with actual library if available)
-// const DLoader = require('dloader');
+> This example demonstrates a conceptual migration from SQL (MySQL) to NoSQL (MongoDB) using a hypothetical DLoader library. Replace the DLoader parts with the actual library if available.
 
-// 1. Configure source (SQL) and target (NoSQL) connections
+## 1. Configure Source (SQL) and Target (NoSQL) Connections
+
+```js
 const sqlConfig = {
   type: 'mysql',
   host: 'localhost',
@@ -17,8 +18,11 @@ const noSqlConfig = {
   url: 'mongodb://localhost:27017',
   database: 'my_nosql_db'
 };
+```
 
-// 2. Define migration and transformation rules
+## 2. Define Migration and Transformation Rules
+
+```js
 const migrationPlan = {
   tables: [
     {
@@ -38,8 +42,11 @@ const migrationPlan = {
     // Add more tables/collections as needed
   ]
 };
+```
 
-// 3. Run migration
+## 3. Run Migration
+
+```js
 async function migrate() {
   // Replace with actual DLoader initialization
   // const loader = new DLoader(sqlConfig, noSqlConfig);
@@ -64,3 +71,8 @@ async function migrate() {
 }
 
 migrate().catch(console.error);
+```
+
+---
+
+**Note:** This is a conceptual example. Replace the commented DLoader code with actual implementation details as needed.
